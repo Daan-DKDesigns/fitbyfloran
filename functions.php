@@ -1,7 +1,7 @@
 <?php
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'FBF_VERSION', '1.4.1' );
+define( 'FBF_VERSION', '1.4.2' );
 
 /**
  * Onderhoudsmodus: bezoekers zien "Binnenkort live", ingelogde beheerders de echte site.

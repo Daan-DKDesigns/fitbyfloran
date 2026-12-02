@@ -930,21 +930,9 @@ html {
     transition: opacity .8s var(--fbf-ease) var(--fbf-delay, 0ms), transform .35s var(--fbf-ease), box-shadow .35s ease, border-color .35s ease;
 }
 
-/* Partnerlogo's: rustig grijs, in kleur bij hover */
+/* Partnerlogo's: altijd in kleur */
 .partner-logo {
     transition: transform .35s var(--fbf-ease), border-color .35s ease, background-color .35s ease;
-}
-
-.partner-logo img {
-    filter: grayscale(1);
-    opacity: .75;
-    transition: filter .4s ease, opacity .4s ease;
-}
-
-.partner-logo:hover img,
-.partner-logo:focus-visible img {
-    filter: none;
-    opacity: 1;
 }
 
 /* Footer- en formulierlinks */
