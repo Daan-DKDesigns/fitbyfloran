@@ -79,7 +79,7 @@
                 "label": "Achtergrondfoto",
                 "name": "hero_achtergrond",
                 "type": "image",
-                "instructions": "Liggende foto, minimaal 1600 pixels breed. Leeg laten = de standaardfoto.",
+                "instructions": "Liggende foto, minimaal 1600 pixels breed. Leeg laten = de standaardfoto. Andere foto kiezen: klik op het potloodje rechtsboven in de foto. Kruisje = foto weghalen.",
                 "return_format": "array",
                 "preview_size": "medium"
             },
@@ -98,7 +98,7 @@
                 "type": "image",
                 "return_format": "array",
                 "preview_size": "medium",
-                "instructions": "Klik op \"Afbeelding toevoegen\" om een foto te uploaden of uit de mediabibliotheek te kiezen. Staande foto werkt het best."
+                "instructions": "Staande foto werkt het best. Andere foto kiezen: klik op het potloodje rechtsboven in de foto. Kruisje = foto weghalen. Is het veld leeg, klik dan op \"Afbeelding toevoegen\"."
             },
             {
                 "key": "field_fbf_about_afbeelding_2",
@@ -107,7 +107,7 @@
                 "type": "image",
                 "return_format": "array",
                 "preview_size": "medium",
-                "instructions": "Liggende foto werkt het best. Leeg laten = de standaardfoto blijft staan."
+                "instructions": "Liggende foto werkt het best. Andere foto kiezen: klik op het potloodje rechtsboven in de foto. Kruisje = foto weghalen. Leeg laten = de standaardfoto blijft staan."
             },
             {
                 "key": "field_fbf_about_kicker",
@@ -264,7 +264,7 @@
                 "type": "image",
                 "return_format": "array",
                 "preview_size": "medium",
-                "instructions": "Leeg laten = de standaardfoto."
+                "instructions": "Leeg laten = de standaardfoto. Andere foto kiezen: klik op het potloodje rechtsboven in de foto. Kruisje = foto weghalen."
             },
             {
                 "key": "field_fbf_tab_specialisaties",

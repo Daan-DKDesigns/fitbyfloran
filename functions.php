@@ -296,6 +296,14 @@ function fbf_register_acf_fields() {
 add_action( 'acf/init', 'fbf_register_acf_fields', 20 );
 
 /**
+ * Bij een foto-veld met al een foto toont ACF het potloodje (andere foto kiezen) en het kruisje
+ * (weghalen) pas als je met de muis over de foto gaat. Altijd tonen, zodat het te vinden is.
+ */
+add_action( 'acf/input/admin_head', function () {
+	echo '<style>.acf-image-uploader .image-wrap .acf-actions.-hover{display:block;opacity:1;visibility:visible}</style>';
+} );
+
+/**
  * Voorpagina bewerken: geen blokeditor en geen leeg tekstvak, want alle inhoud komt uit de
  * velden (in tabbladen per sectie). Zo ziet Floran direct alles wat hij kan aanpassen,
  * in plaats van een lege editor met de velden helemaal onderaan.
